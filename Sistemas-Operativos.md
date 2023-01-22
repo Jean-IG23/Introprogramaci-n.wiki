@@ -1,4 +1,4 @@
-### **##  SISTEMAS OPERATIVOS**
+### **SISTEMAS OPERATIVOS**
 
 ## **¿Qué es un sistema operativo?**
 
