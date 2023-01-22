@@ -1,10 +1,10 @@
-** Sistemas de Información**
+** ### Sistemas de Información**
 
 Te explicamos qué son los sistemas de información y cómo se clasifican. Elementos de un sistema de información y algunos ejemplos.
 
 ![](https://sites.google.com/site/davidchavezacuna/_/rsrc/1345397523032/informatica-y-la-computacion/tipos-y-usos-de-los-sistemas-de-informacion/estructura.jpg)
 
-** ¿Qué es un sistema de información?**
+** ## ¿Qué es un sistema de información?**
 
 Cuando se habla de un sistema de información (SI) se refiere a un conjunto ordenado de mecanismos que tienen como fin la administración de datos y de información, de manera que puedan ser recuperados y procesados fácil y rápidamente.
 
@@ -18,7 +18,7 @@ Todo sistema de información se compone de una serie de recursos interconectados
 Se debe destacar que no es lo mismo un sistema de información que un sistema informático, si bien estos últimos constituyan a menudo el grueso de los recursos de un SI. Pero existen muchos otros métodos para los sistemas de información, que no necesariamente pasan por la informática.
 
 
-** Tipos de sistemas de información**
+** ## Tipos de sistemas de información**
 
 Desde un punto de vista empresarial u organizativo, los sistemas de información pueden clasificarse en:
 
@@ -29,7 +29,7 @@ Desde un punto de vista empresarial u organizativo, los sistemas de información
 
 Existen otras formas especializadas o aplicadas de SI, dependiendo del campo puntual y de las funciones específicas que se esperan de cada uno. Sería demasiado extenso enlistarlas a todas.
 
-** Elementos de un sistema de información**
+** ## Elementos de un sistema de información**
 
 Por lo general se considera que todos los SI contienen una diversidad de elementos clasificables en cinco grandes categorías:
 
@@ -39,7 +39,7 @@ Por lo general se considera que todos los SI contienen una diversidad de element
     Elementos materiales. Se refiere al emplazamiento del sistema, a su soporte físico y ubicación.
     Elementos administrativos. Aquellos relacionados con los procesos, la mecánica de conducción, los permisos, informes, transacciones, etc.
 
-** Ejemplos de sistema de información**
+** ## Ejemplos de sistema de información**
 
 Algunos ejemplos de SI pueden ser:
 
